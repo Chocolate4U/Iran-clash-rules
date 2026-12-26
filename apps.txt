@@ -1,0 +1,17 @@
+# clash rules in text format, require clash permium 1.15.0+ or clash-meta 1.14.4+
+PROCESS-NAME,"http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd">
+PROCESS-NAME,<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN"
+PROCESS-NAME,</body>
+PROCESS-NAME,</head>
+PROCESS-NAME,</html>
+PROCESS-NAME,<?xml version="1.0" encoding="utf-8"?>
+PROCESS-NAME,<body>
+PROCESS-NAME,<h1>Error 503 Backend.max_conn reached</h1>
+PROCESS-NAME,<h3>Error 54113</h3>
+PROCESS-NAME,<head>
+PROCESS-NAME,<hr>
+PROCESS-NAME,<html>
+PROCESS-NAME,<p>Backend.max_conn reached</p>
+PROCESS-NAME,<p>Details: cache-hhr-khhr2060041-HHR 1798286284 4049623314</p>
+PROCESS-NAME,<p>Varnish cache server</p>
+PROCESS-NAME,<title>503 Backend.max_conn reached</title>
